@@ -180,13 +180,14 @@
   {
     "id": "nutricionista",
     "nome": "Nutricionista",
-    "status": "ativa",
+    "status": "inativa",
     "vagas_disponiveis": 1,
     "requisitos": [],
     "beneficios": [],
     "created_by": "Maria Sabrina",
     "created_at": "2026-11-19T08:02:55.373689",
-    "inserido_em": "2026-11-19T08:02:55.373689"
+    "inserido_em": "2026-11-19T08:02:55.373689",
+    "updated_at": "2026-12-04T08:01:24.825045"
   },
   {
     "id": "vendedor",
