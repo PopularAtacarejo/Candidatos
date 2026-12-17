@@ -1190,8 +1190,16 @@
     ],
     "id": "2b7c7fd8b0e5",
     "enviado_em": "2026-09-26T14:30:57.131548",
-    "status": "Novo",
-    "processado_em": "2026-09-26T14:30:57.131560"
+    "status": "Visualizada",
+    "processado_em": "2026-09-26T14:30:57.131560",
+    "ultimo_visualizador": "Victor Kauã Brito Silva",
+    "ultimo_visualizado_em": "2026-12-17T18:08:53.489604",
+    "view_history": [
+      {
+        "viewer": "Victor Kauã Brito Silva",
+        "timestamp": "2026-12-17T18:08:53.489604"
+      }
+    ]
   },
   {
     "nome": "Wellysson Pedro De Lima Santos",
