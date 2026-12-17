@@ -1000,8 +1000,16 @@
     ],
     "id": "f2753f8fcdc9",
     "enviado_em": "2026-09-25T16:29:22.237292",
-    "status": "Novo",
-    "processado_em": "2026-09-25T16:29:22.237299"
+    "status": "Visualizada",
+    "processado_em": "2026-09-25T16:29:22.237299",
+    "ultimo_visualizador": "Victor Kauã Brito Silva",
+    "ultimo_visualizado_em": "2026-12-17T17:53:46.210516",
+    "view_history": [
+      {
+        "viewer": "Victor Kauã Brito Silva",
+        "timestamp": "2026-12-17T17:53:46.210516"
+      }
+    ]
   },
   {
     "nome": "Evlin gabryella Bezerra Araújo",
